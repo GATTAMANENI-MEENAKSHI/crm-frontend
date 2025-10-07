@@ -15,7 +15,7 @@ save_button[0].addEventListener('click',async (e)=> {
     };
     try {
 
-        let response = await fetch("https://customerrelationshipmanager-production-67ff.up.railway.app/owner/signup", {
+        let response = await fetch("https://customerrelationshipmanager-production-a064.up.railway.app/owner/signup", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

@@ -16,7 +16,7 @@ save_button[0].addEventListener('click',async (e)=> {
     headers.set("Authorization", "Basic " + btoa(email + ":" + password))
 
     try {
-        let response = await fetch("https://customerrelationshipmanager-production-67ff.up.railway.app/owner/dummy", { headers });
+        let response = await fetch("https://customerrelationshipmanager-production-a064.up.railway.app/owner/dummy", { headers });
 
         if (response.status === 401) {
             // Credentials incorrect
